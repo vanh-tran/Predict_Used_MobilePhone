@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "G17 · Định giá điện thoại cũ",
+  "version": "1.0",
+  "description": "Giá hợp lý của nhóm G17 ngay trên Chợ Tốt. Cần chạy: python run_g17.py",
+  "permissions": ["storage"],
+  "host_permissions": ["http://127.0.0.1:8600/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.chotot.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "G17 · Định giá",
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icons/16.png", "48": "icons/48.png" }
+  },
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" }
+}

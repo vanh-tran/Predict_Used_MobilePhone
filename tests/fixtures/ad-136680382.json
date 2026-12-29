@@ -1,0 +1,39 @@
+{
+ "ad": {
+  "list_id": 136680382,
+  "subject": "APPLE IPHONE XS MAX 64GB",
+  "body": "Iphone xsmax 64gb, main zin, màn thay, pin thay, full chức năng không lỗi, dùng ổn định\nIcloud sạch bao reset các kiểu\nKhông bớt, ship cọc 100\nKhông phụ kiện",
+  "price": 2200000,
+  "category": 5010,
+  "region_name": "Tp Hồ Chí Minh",
+  "number_of_images": 5,
+  "sold_ads": 52,
+  "mobile_brand": 1,
+  "mobile_model": 593,
+  "mobile_capacity": 5,
+  "elt_condition": 2,
+  "image": "https://cdn.chotot.com/_sVuuu-lqaH-KHX11TIsnDoBMxEVXM0Dg9BGlXcvFmE/preset:listing/plain/64262971eab046ebbaf95f1020d2a1dd-3017417407971718730.jpg"
+ },
+ "parameters": [
+  {
+   "id": "mobile_brand",
+   "label": "Hãng",
+   "value": "Apple"
+  },
+  {
+   "id": "mobile_model",
+   "label": "Dòng máy",
+   "value": "iPhone XS Max"
+  },
+  {
+   "id": "elt_condition",
+   "label": "Tình trạng",
+   "value": "Đã sử dụng (chưa sửa chữa)"
+  },
+  {
+   "id": "mobile_capacity",
+   "label": "Dung lượng",
+   "value": "64 GB"
+  }
+ ]
+}
